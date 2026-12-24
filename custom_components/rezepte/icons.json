@@ -1,0 +1,22 @@
+{
+  "services": {
+    "aus_fotos": {
+      "service": "mdi:camera"
+    },
+    "aus_link": {
+      "service": "mdi:link-variant"
+    },
+    "angebote_holen": {
+      "service": "mdi:tag-multiple"
+    },
+    "aus_angeboten": {
+      "service": "mdi:basket"
+    },
+    "ergaenzen": {
+      "service": "mdi:nutrition"
+    },
+    "was_kostet": {
+      "service": "mdi:cash-register"
+    }
+  }
+}

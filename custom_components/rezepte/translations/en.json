@@ -1,0 +1,348 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Recipes",
+        "description": "Capture recipes from photos, web pages and YouTube with AI. Then add the “Recipes” card to a dashboard.",
+        "data": {
+          "todo_entity": "Recipe list",
+          "ai_task_entity": "AI for recognition",
+          "ai_task_fallback_entity": "Fallback AI (optional)",
+          "cook_list_entity": "Cooking list – “want to cook” (optional)",
+          "shopping_list_entity": "Shopping list (optional)",
+          "gemini_api_key": "Gemini API key for YouTube (optional)"
+        },
+        "data_description": {
+          "todo_entity": "To-do list that stores the recipes. Best a dedicated local list “Recipes” (Local To-do integration).",
+          "ai_task_entity": "AI task that reads photos and web pages (e.g. Google Gemini, OpenAI). Must understand images for photos.",
+          "ai_task_fallback_entity": "Used when the first AI does not answer.",
+          "cook_list_entity": "Swiping a recipe to the left puts it on this list.",
+          "shopping_list_entity": "Ingredients you need to buy go here.",
+          "gemini_api_key": "Only needed for YouTube videos: Gemini watches the video directly. Free key at aistudio.google.com."
+        }
+      },
+      "haushalt": {
+        "title": "Household & offers",
+        "description": "For “Cook with the offers”: dishes from current supermarket offers. Everything can be changed later and adjusted per plan in the card. The integration ships no prices: they come from your own files or from your AI. Without either, plans use reference prices.",
+        "data": {
+          "maerkte": "Supermarkets",
+          "plz": "Postcode (optional)",
+          "personen": "People",
+          "kinder": "Of which children",
+          "anzahl": "Dishes per week",
+          "budget": "Budget per week",
+          "preise_freigabe": "Let my AI search for prices",
+          "geraete": "Kitchen appliances",
+          "ernaehrung": "Diet",
+          "schwerpunkte": "Focus",
+          "ohne": "Without",
+          "ziel": "Goal",
+          "kcal_tag": "Calories per day",
+          "kochzeit": "Maximum cooking time"
+        },
+        "data_description": {
+          "maerkte": "Where you shop.",
+          "plz": "For chains with regional offers. Only sent to your AI if you allow the search.",
+          "personen": "Quantities and costs are planned for this many people.",
+          "kinder": "Children eat smaller portions – amounts and costs adapt.",
+          "anzahl": "How many dishes the weekly plan suggests.",
+          "budget": "For all dishes of the week together. 0 or empty = no limit.",
+          "preise_freigabe": "Your AI then searches the internet for offers and standard prices, once a week and when planning. It needs internet access; depending on the provider this costs something. You are responsible for the terms of the pages it visits.",
+          "geraete": "Only dishes that can be made with these. Nothing selected = everything allowed.",
+          "ernaehrung": "Basic diet.",
+          "schwerpunkte": "Several possible, e.g. keto and high-protein.",
+          "ohne": "Strictly left out, also hidden in sauces or ready-made products.",
+          "ziel": "Shapes the choice of dishes. Applies to the adults.",
+          "kcal_tag": "Per adult. One dish covers about 35% of it as a main meal. Empty = no target.",
+          "kochzeit": "Total time per dish. Empty = any."
+        }
+      }
+    },
+    "error": {
+      "same_list": "The recipe list must not also be the cooking or shopping list.",
+      "plz": "Please enter a 5-digit postcode."
+    },
+    "abort": {
+      "single_instance_allowed": "Recipes is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configure Recipes",
+        "menu_options": {
+          "listen": "Lists & AI",
+          "haushalt": "Household & offers"
+        }
+      },
+      "listen": {
+        "title": "Lists & AI",
+        "description": "Capture recipes from photos, web pages and YouTube with AI.",
+        "data": {
+          "todo_entity": "Recipe list",
+          "ai_task_entity": "AI for recognition",
+          "ai_task_fallback_entity": "Fallback AI (optional)",
+          "cook_list_entity": "Cooking list – “want to cook” (optional)",
+          "shopping_list_entity": "Shopping list (optional)",
+          "gemini_api_key": "Gemini API key for YouTube (optional)"
+        },
+        "data_description": {
+          "todo_entity": "To-do list that stores the recipes. Best a dedicated local list “Recipes” (Local To-do integration).",
+          "ai_task_entity": "AI task that reads photos and web pages (e.g. Google Gemini, OpenAI). Must understand images for photos.",
+          "ai_task_fallback_entity": "Used when the first AI does not answer.",
+          "cook_list_entity": "Swiping a recipe to the left puts it on this list.",
+          "shopping_list_entity": "Ingredients you need to buy go here.",
+          "gemini_api_key": "Only needed for YouTube videos: Gemini watches the video directly. Free key at aistudio.google.com."
+        }
+      },
+      "haushalt": {
+        "title": "Household & offers",
+        "description": "For “Cook with the offers”: dishes from current supermarket offers. Can be adjusted per plan in the card. The integration ships no prices: they come from your own files or from your AI. Without either, plans use reference prices.",
+        "data": {
+          "maerkte": "Supermarkets",
+          "plz": "Postcode (optional)",
+          "personen": "People",
+          "kinder": "Of which children",
+          "anzahl": "Dishes per week",
+          "budget": "Budget per week",
+          "preise_freigabe": "Let my AI search for prices",
+          "geraete": "Kitchen appliances",
+          "ernaehrung": "Diet",
+          "schwerpunkte": "Focus",
+          "ohne": "Without",
+          "ziel": "Goal",
+          "kcal_tag": "Calories per day",
+          "kochzeit": "Maximum cooking time"
+        },
+        "data_description": {
+          "maerkte": "Where you shop.",
+          "plz": "For chains with regional offers. Only sent to your AI if you allow the search.",
+          "personen": "Quantities and costs are planned for this many people.",
+          "kinder": "Children eat smaller portions – amounts and costs adapt.",
+          "anzahl": "How many dishes the weekly plan suggests.",
+          "budget": "For all dishes of the week together. 0 or empty = no limit.",
+          "preise_freigabe": "Your AI then searches the internet for offers and standard prices, once a week and when planning. It needs internet access; depending on the provider this costs something. You are responsible for the terms of the pages it visits.",
+          "geraete": "Only dishes that can be made with these. Nothing selected = everything allowed.",
+          "ernaehrung": "Basic diet.",
+          "schwerpunkte": "Several possible, e.g. keto and high-protein.",
+          "ohne": "Strictly left out, also hidden in sauces or ready-made products.",
+          "ziel": "Shapes the choice of dishes. Applies to the adults.",
+          "kcal_tag": "Per adult. One dish covers about 35% of it as a main meal. Empty = no target.",
+          "kochzeit": "Total time per dish. Empty = any."
+        }
+      }
+    },
+    "error": {
+      "same_list": "The recipe list must not also be the cooking or shopping list.",
+      "plz": "Please enter a 5-digit postcode."
+    }
+  },
+  "selector": {
+    "geraete": {
+      "options": {
+        "herd": "Stove",
+        "backofen": "Oven",
+        "heissluftfritteuse": "Air fryer",
+        "mikrowelle": "Microwave",
+        "kuechenmaschine": "Food processor (Thermomix & co.)",
+        "schnellkochtopf": "Pressure cooker",
+        "grill": "Grill"
+      }
+    },
+    "ernaehrung": {
+      "options": {
+        "alles": "Everything",
+        "flexitarisch": "Flexitarian",
+        "pescetarisch": "Pescatarian",
+        "vegetarisch": "Vegetarian",
+        "vegan": "Vegan"
+      }
+    },
+    "schwerpunkte": {
+      "options": {
+        "keto": "Keto / low carb",
+        "ballaststoffreich": "High fibre",
+        "eiweissreich": "High protein",
+        "viel_fleisch": "Lots of meat",
+        "leicht": "Light",
+        "schnell": "Quick",
+        "kinder": "Child-friendly",
+        "vorkochen": "Meal prep & batch cooking"
+      }
+    },
+    "ohne": {
+      "options": {
+        "fisch": "Fish",
+        "meeresfruechte": "Seafood",
+        "schwein": "Pork",
+        "alkohol": "Alcohol",
+        "laktose": "Lactose",
+        "gluten": "Gluten",
+        "nuesse": "Nuts",
+        "ei": "Egg"
+      }
+    },
+    "ziel": {
+      "options": {
+        "egal": "No goal",
+        "abnehmen": "Lose weight",
+        "muskeln": "Build / keep muscle",
+        "halten": "Keep weight"
+      }
+    }
+  },
+  "services": {
+    "aus_fotos": {
+      "name": "Recipe from photos",
+      "description": "Reads a recipe from uploaded photos (media folder rezepte) and saves it.",
+      "fields": {
+        "fotos": {
+          "name": "Photos",
+          "description": "File names without .jpg in page order."
+        },
+        "ersetzen": {
+          "name": "Replace",
+          "description": "UID of a placeholder to remove afterwards."
+        }
+      }
+    },
+    "aus_link": {
+      "name": "Recipe from link",
+      "description": "Fetches a recipe from a web page or a YouTube video and saves it.",
+      "fields": {
+        "url": {
+          "name": "Link",
+          "description": "Address of the recipe page or video."
+        }
+      }
+    },
+    "angebote_holen": {
+      "name": "Get offers",
+      "description": "Returns the current offers of the chosen supermarkets.",
+      "fields": {
+        "maerkte": {
+          "name": "Supermarkets",
+          "description": "Chains: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland. Default: from the household settings."
+        },
+        "plz": {
+          "name": "Postcode",
+          "description": "For chains with regional offers. Default: from the household settings."
+        }
+      }
+    },
+    "aus_angeboten": {
+      "name": "Recipes from offers",
+      "description": "Plans dishes from the current offers. Fields left out come from the household settings.",
+      "fields": {
+        "maerkte": {
+          "name": "Supermarkets",
+          "description": "Chains: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland."
+        },
+        "plz": {
+          "name": "Postcode",
+          "description": "For chains with regional offers. Default: from the household settings."
+        },
+        "personen": {
+          "name": "People",
+          "description": "How many people the dishes are for."
+        },
+        "kinder": {
+          "name": "Of which children",
+          "description": "How many of the people are children (smaller portions)."
+        },
+        "anzahl": {
+          "name": "Number of dishes",
+          "description": "How many different dishes to suggest (1–7)."
+        },
+        "budget": {
+          "name": "Budget",
+          "description": "Euros for all suggested dishes together. 0 = no limit."
+        },
+        "geraete": {
+          "name": "Kitchen appliances",
+          "description": "Only dishes that can be made with these."
+        },
+        "ernaehrung": {
+          "name": "Diet",
+          "description": "Everything, flexitarian, pescatarian, vegetarian or vegan."
+        },
+        "schwerpunkte": {
+          "name": "Focus",
+          "description": "e.g. keto, high fibre, high protein, lots of meat."
+        },
+        "ohne": {
+          "name": "Without",
+          "description": "Strictly left out, e.g. fish, pork, gluten."
+        },
+        "ausschliessen": {
+          "name": "Already planned",
+          "description": "Titles of dishes that must not be suggested again (for “one more” or “swap”)."
+        },
+        "wunsch": {
+          "name": "Wishes",
+          "description": "Free text, e.g. no mushrooms, Asian please."
+        },
+        "eigene_rezepte": {
+          "name": "Include own recipes",
+          "description": "Also suggest saved recipes that fit the offers."
+        },
+        "speichern": {
+          "name": "Save",
+          "description": "Save the new dishes to the recipe list right away."
+        },
+        "ab": {
+          "name": "Week starting",
+          "description": "Plan the week starting on this day, also in advance: only offers valid then. Without offers, the AI plans with standard prices."
+        },
+        "ziel": {
+          "name": "Goal",
+          "description": "Shapes the choice of dishes. Applies to the adults."
+        },
+        "kcal_tag": {
+          "name": "Calories per day",
+          "description": "Per adult. One dish covers about 35% of it as a main meal. Empty = no target."
+        },
+        "kochzeit": {
+          "name": "Maximum cooking time",
+          "description": "Total time per dish. Empty = any."
+        }
+      }
+    },
+    "preise_auffrischen": {
+      "name": "Refresh standard prices",
+      "description": "Lets your AI search for standard prices again right away, for all ingredients without a price of your own. Runs in the background; the card shows the progress."
+    },
+    "ergaenzen": {
+      "name": "Add nutrition and photos",
+      "description": "Estimates nutrition for saved recipes and looks for missing photos.",
+      "fields": {
+        "rezepte": {
+          "name": "Recipes",
+          "description": "UIDs of the recipes in the to-do list (at most 6 per call)."
+        }
+      }
+    },
+    "was_kostet": {
+      "name": "What does it cost today",
+      "description": "Calculates a recipe with today's offers and regular prices: cost of the amounts used, plus package prices.",
+      "fields": {
+        "titel": {
+          "name": "Title",
+          "description": "Name of the recipe (optional)."
+        },
+        "zutaten": {
+          "name": "Ingredients",
+          "description": "One line per ingredient, e.g. 500 g minced meat (at most 60)."
+        },
+        "maerkte": {
+          "name": "Supermarkets",
+          "description": "Chains: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland. Default: from the household settings."
+        },
+        "plz": {
+          "name": "Postcode",
+          "description": "For chains with regional offers. Default: from the household settings."
+        }
+      }
+    }
+  }
+}

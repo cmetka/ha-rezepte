@@ -1,0 +1,27 @@
+{
+  "domain": "rezepte",
+  "name": "Rezepte",
+  "after_dependencies": [
+    "ai_task",
+    "todo",
+    "lovelace",
+    "media_source"
+  ],
+  "categories": [
+    "productivity_information.shopping_groceries"
+  ],
+  "codeowners": [
+    "@cmetka"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http"
+  ],
+  "documentation": "https://github.com/cmetka/ha-rezepte",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/cmetka/ha-rezepte/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "3.0.0"
+}

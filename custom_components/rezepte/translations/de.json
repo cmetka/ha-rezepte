@@ -1,0 +1,348 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Rezepte einrichten",
+        "description": "Rezepte aus Fotos, Webseiten und YouTube per KI erfassen. Danach die Karte „Rezepte“ auf ein Dashboard ziehen.",
+        "data": {
+          "todo_entity": "Rezeptliste",
+          "ai_task_entity": "KI für die Erkennung",
+          "ai_task_fallback_entity": "Ausweich-KI (optional)",
+          "cook_list_entity": "Kochliste – „wollen wir kochen“ (optional)",
+          "shopping_list_entity": "Einkaufsliste (optional)",
+          "gemini_api_key": "Gemini-API-Schlüssel für YouTube (optional)"
+        },
+        "data_description": {
+          "todo_entity": "To-do-Liste, in der die Rezepte gespeichert werden. Am besten eine eigene lokale Liste „Rezepte“ (Integration „Lokale To-do-Liste“).",
+          "ai_task_entity": "KI-Aufgabe, die Fotos und Webseiten liest (z. B. Google Gemini, OpenAI). Für Fotos muss sie Bilder verstehen.",
+          "ai_task_fallback_entity": "Wird benutzt, wenn die erste KI gerade nicht antwortet.",
+          "cook_list_entity": "Rezept in der Liste nach links wischen setzt es auf diese Liste.",
+          "shopping_list_entity": "Hierhin kommen die Zutaten, die ihr kaufen müsst.",
+          "gemini_api_key": "Nur für YouTube-Videos nötig: Gemini sieht sich das Video direkt an. Schlüssel kostenlos unter aistudio.google.com."
+        }
+      },
+      "haushalt": {
+        "title": "Haushalt & Angebote",
+        "description": "Für „Kochen mit den Angeboten“: Gerichte aus aktuellen Angeboten der Supermärkte. Alles lässt sich später ändern und in der Karte für jeden Plan anpassen. Preise bringt die Integration nicht mit: Sie kommen aus deinen eigenen Dateien oder von deiner KI. Ohne beides rechnet der Plan mit Richtwerten.",
+        "data": {
+          "maerkte": "Supermärkte",
+          "plz": "Postleitzahl (optional)",
+          "personen": "Personen",
+          "kinder": "Davon Kinder",
+          "anzahl": "Gerichte pro Woche",
+          "budget": "Budget pro Woche",
+          "preise_freigabe": "Preise über meine KI suchen lassen",
+          "geraete": "Küchengeräte",
+          "ernaehrung": "Ernährung",
+          "schwerpunkte": "Schwerpunkt",
+          "ohne": "Ohne",
+          "ziel": "Ziel",
+          "kcal_tag": "Kalorien pro Tag",
+          "kochzeit": "Kochzeit höchstens"
+        },
+        "data_description": {
+          "maerkte": "Wo ihr einkauft.",
+          "plz": "Für Ketten mit regionalen Angeboten. Geht nur an deine KI, wenn du die Suche freigibst.",
+          "personen": "Mengen und Kosten werden für so viele Personen geplant.",
+          "kinder": "Kinder essen kleinere Portionen – Mengen und Kosten passen sich an.",
+          "anzahl": "So viele Gerichte schlägt der Wochenplan vor.",
+          "budget": "Für alle Gerichte der Woche zusammen. 0 oder leer = kein Limit.",
+          "preise_freigabe": "Deine KI sucht dann im Internet nach Angeboten und Normalpreisen, einmal je Woche und beim Planen. Sie muss dafür Zugriff aufs Internet haben; je nach Anbieter kostet das etwas. Für die Bedingungen der besuchten Seiten bist du selbst verantwortlich.",
+          "geraete": "Nur Gerichte, die sich damit zubereiten lassen. Nichts gewählt = alles erlaubt.",
+          "ernaehrung": "Grundsätzliche Ernährungsform.",
+          "schwerpunkte": "Mehrere möglich, z. B. Keto und eiweißreich.",
+          "ohne": "Wird strikt weggelassen, auch versteckt in Saucen oder Fertigprodukten.",
+          "ziel": "Prägt die Auswahl der Gerichte. Gilt für die Erwachsenen.",
+          "kcal_tag": "Pro Erwachsenem. Ein Gericht deckt davon als Hauptmahlzeit etwa 35 %. Leer = keine Vorgabe.",
+          "kochzeit": "Gesamtzeit je Gericht. Leer = egal."
+        }
+      }
+    },
+    "error": {
+      "same_list": "Die Rezeptliste darf nicht gleichzeitig Koch- oder Einkaufsliste sein.",
+      "plz": "Bitte eine 5-stellige Postleitzahl eingeben."
+    },
+    "abort": {
+      "single_instance_allowed": "Rezepte ist schon eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Rezepte konfigurieren",
+        "menu_options": {
+          "listen": "Listen & KI",
+          "haushalt": "Haushalt & Angebote"
+        }
+      },
+      "listen": {
+        "title": "Listen & KI",
+        "description": "Rezepte aus Fotos, Webseiten und YouTube per KI erfassen.",
+        "data": {
+          "todo_entity": "Rezeptliste",
+          "ai_task_entity": "KI für die Erkennung",
+          "ai_task_fallback_entity": "Ausweich-KI (optional)",
+          "cook_list_entity": "Kochliste – „wollen wir kochen“ (optional)",
+          "shopping_list_entity": "Einkaufsliste (optional)",
+          "gemini_api_key": "Gemini-API-Schlüssel für YouTube (optional)"
+        },
+        "data_description": {
+          "todo_entity": "To-do-Liste, in der die Rezepte gespeichert werden. Am besten eine eigene lokale Liste „Rezepte“ (Integration „Lokale To-do-Liste“).",
+          "ai_task_entity": "KI-Aufgabe, die Fotos und Webseiten liest (z. B. Google Gemini, OpenAI). Für Fotos muss sie Bilder verstehen.",
+          "ai_task_fallback_entity": "Wird benutzt, wenn die erste KI gerade nicht antwortet.",
+          "cook_list_entity": "Rezept in der Liste nach links wischen setzt es auf diese Liste.",
+          "shopping_list_entity": "Hierhin kommen die Zutaten, die ihr kaufen müsst.",
+          "gemini_api_key": "Nur für YouTube-Videos nötig: Gemini sieht sich das Video direkt an. Schlüssel kostenlos unter aistudio.google.com."
+        }
+      },
+      "haushalt": {
+        "title": "Haushalt & Angebote",
+        "description": "Für „Kochen mit den Angeboten“: Gerichte aus aktuellen Angeboten der Supermärkte. Lässt sich in der Karte für jeden Plan anpassen. Preise bringt die Integration nicht mit: Sie kommen aus deinen eigenen Dateien oder von deiner KI. Ohne beides rechnet der Plan mit Richtwerten.",
+        "data": {
+          "maerkte": "Supermärkte",
+          "plz": "Postleitzahl (optional)",
+          "personen": "Personen",
+          "kinder": "Davon Kinder",
+          "anzahl": "Gerichte pro Woche",
+          "budget": "Budget pro Woche",
+          "preise_freigabe": "Preise über meine KI suchen lassen",
+          "geraete": "Küchengeräte",
+          "ernaehrung": "Ernährung",
+          "schwerpunkte": "Schwerpunkt",
+          "ohne": "Ohne",
+          "ziel": "Ziel",
+          "kcal_tag": "Kalorien pro Tag",
+          "kochzeit": "Kochzeit höchstens"
+        },
+        "data_description": {
+          "maerkte": "Wo ihr einkauft.",
+          "plz": "Für Ketten mit regionalen Angeboten. Geht nur an deine KI, wenn du die Suche freigibst.",
+          "personen": "Mengen und Kosten werden für so viele Personen geplant.",
+          "kinder": "Kinder essen kleinere Portionen – Mengen und Kosten passen sich an.",
+          "anzahl": "So viele Gerichte schlägt der Wochenplan vor.",
+          "budget": "Für alle Gerichte der Woche zusammen. 0 oder leer = kein Limit.",
+          "preise_freigabe": "Deine KI sucht dann im Internet nach Angeboten und Normalpreisen, einmal je Woche und beim Planen. Sie muss dafür Zugriff aufs Internet haben; je nach Anbieter kostet das etwas. Für die Bedingungen der besuchten Seiten bist du selbst verantwortlich.",
+          "geraete": "Nur Gerichte, die sich damit zubereiten lassen. Nichts gewählt = alles erlaubt.",
+          "ernaehrung": "Grundsätzliche Ernährungsform.",
+          "schwerpunkte": "Mehrere möglich, z. B. Keto und eiweißreich.",
+          "ohne": "Wird strikt weggelassen, auch versteckt in Saucen oder Fertigprodukten.",
+          "ziel": "Prägt die Auswahl der Gerichte. Gilt für die Erwachsenen.",
+          "kcal_tag": "Pro Erwachsenem. Ein Gericht deckt davon als Hauptmahlzeit etwa 35 %. Leer = keine Vorgabe.",
+          "kochzeit": "Gesamtzeit je Gericht. Leer = egal."
+        }
+      }
+    },
+    "error": {
+      "same_list": "Die Rezeptliste darf nicht gleichzeitig Koch- oder Einkaufsliste sein.",
+      "plz": "Bitte eine 5-stellige Postleitzahl eingeben."
+    }
+  },
+  "selector": {
+    "geraete": {
+      "options": {
+        "herd": "Herd",
+        "backofen": "Backofen",
+        "heissluftfritteuse": "Heißluftfritteuse",
+        "mikrowelle": "Mikrowelle",
+        "kuechenmaschine": "Küchenmaschine (Thermomix & Co.)",
+        "schnellkochtopf": "Schnellkochtopf",
+        "grill": "Grill"
+      }
+    },
+    "ernaehrung": {
+      "options": {
+        "alles": "Alles",
+        "flexitarisch": "Flexitarisch",
+        "pescetarisch": "Pescetarisch",
+        "vegetarisch": "Vegetarisch",
+        "vegan": "Vegan"
+      }
+    },
+    "schwerpunkte": {
+      "options": {
+        "keto": "Keto / Low Carb",
+        "ballaststoffreich": "Ballaststoffreich",
+        "eiweissreich": "Eiweißreich / High Protein",
+        "viel_fleisch": "Viel Fleisch",
+        "leicht": "Leicht",
+        "schnell": "Schnell",
+        "kinder": "Kinderfreundlich",
+        "vorkochen": "Meal Prep & Vorkochen"
+      }
+    },
+    "ohne": {
+      "options": {
+        "fisch": "Fisch",
+        "meeresfruechte": "Meeresfrüchte",
+        "schwein": "Schweinefleisch",
+        "alkohol": "Alkohol",
+        "laktose": "Laktose",
+        "gluten": "Gluten",
+        "nuesse": "Nüsse",
+        "ei": "Ei"
+      }
+    },
+    "ziel": {
+      "options": {
+        "egal": "Kein Ziel",
+        "abnehmen": "Abnehmen",
+        "muskeln": "Muskeln aufbauen / erhalten",
+        "halten": "Gewicht halten"
+      }
+    }
+  },
+  "services": {
+    "aus_fotos": {
+      "name": "Rezept aus Fotos",
+      "description": "Liest ein Rezept von hochgeladenen Fotos (Medienordner rezepte) und speichert es.",
+      "fields": {
+        "fotos": {
+          "name": "Fotos",
+          "description": "Dateinamen ohne .jpg in Seitenreihenfolge."
+        },
+        "ersetzen": {
+          "name": "Ersetzen",
+          "description": "UID eines Platzhalters, der danach entfernt wird."
+        }
+      }
+    },
+    "aus_link": {
+      "name": "Rezept aus Link",
+      "description": "Holt ein Rezept von einer Webseite oder einem YouTube-Video und speichert es.",
+      "fields": {
+        "url": {
+          "name": "Link",
+          "description": "Adresse der Rezeptseite oder des Videos."
+        }
+      }
+    },
+    "angebote_holen": {
+      "name": "Angebote holen",
+      "description": "Liefert die aktuellen Angebote der gewählten Supermärkte.",
+      "fields": {
+        "maerkte": {
+          "name": "Supermärkte",
+          "description": "Ketten: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland. Ohne Angabe: aus „Haushalt & Angebote“."
+        },
+        "plz": {
+          "name": "Postleitzahl",
+          "description": "Für Ketten mit regionalen Angeboten. Ohne Angabe: aus „Haushalt & Angebote“."
+        }
+      }
+    },
+    "aus_angeboten": {
+      "name": "Rezepte aus Angeboten",
+      "description": "Plant Gerichte aus den aktuellen Angeboten. Was fehlt, kommt aus „Haushalt & Angebote“.",
+      "fields": {
+        "maerkte": {
+          "name": "Supermärkte",
+          "description": "Ketten: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland."
+        },
+        "plz": {
+          "name": "Postleitzahl",
+          "description": "Für Ketten mit regionalen Angeboten. Ohne Angabe: aus „Haushalt & Angebote“."
+        },
+        "personen": {
+          "name": "Personen",
+          "description": "Für wie viele Personen gekocht wird."
+        },
+        "kinder": {
+          "name": "Davon Kinder",
+          "description": "Wie viele der Personen Kinder sind (kleinere Portionen)."
+        },
+        "anzahl": {
+          "name": "Anzahl Gerichte",
+          "description": "Wie viele verschiedene Gerichte vorgeschlagen werden (1–7)."
+        },
+        "budget": {
+          "name": "Budget",
+          "description": "Euro für alle vorgeschlagenen Gerichte zusammen. 0 = kein Limit."
+        },
+        "geraete": {
+          "name": "Küchengeräte",
+          "description": "Nur Gerichte, die sich damit zubereiten lassen."
+        },
+        "ernaehrung": {
+          "name": "Ernährung",
+          "description": "Alles, flexitarisch, pescetarisch, vegetarisch oder vegan."
+        },
+        "schwerpunkte": {
+          "name": "Schwerpunkt",
+          "description": "z. B. Keto, ballaststoffreich, eiweißreich, viel Fleisch."
+        },
+        "ohne": {
+          "name": "Ohne",
+          "description": "Wird strikt weggelassen, z. B. Fisch, Schweinefleisch, Gluten."
+        },
+        "ausschliessen": {
+          "name": "Schon geplant",
+          "description": "Titel von Gerichten, die nicht noch einmal kommen sollen (für „weiteres Gericht“ oder „tauschen“)."
+        },
+        "wunsch": {
+          "name": "Wünsche",
+          "description": "Freitext, z. B. keine Pilze, gern asiatisch."
+        },
+        "eigene_rezepte": {
+          "name": "Eigene Rezepte einbeziehen",
+          "description": "Auch gespeicherte Rezepte vorschlagen, die zu den Angeboten passen."
+        },
+        "speichern": {
+          "name": "Speichern",
+          "description": "Neue Gerichte gleich in die Rezeptliste speichern."
+        },
+        "ab": {
+          "name": "Woche ab",
+          "description": "Die Woche ab diesem Tag planen, auch im Voraus: nur Angebote, die dann gelten. Gibt es keine Angebote, plant die KI mit Normalpreisen."
+        },
+        "ziel": {
+          "name": "Ziel",
+          "description": "Prägt die Auswahl der Gerichte. Gilt für die Erwachsenen."
+        },
+        "kcal_tag": {
+          "name": "Kalorien pro Tag",
+          "description": "Pro Erwachsenem. Ein Gericht deckt davon als Hauptmahlzeit etwa 35 %. Leer = keine Vorgabe."
+        },
+        "kochzeit": {
+          "name": "Kochzeit höchstens",
+          "description": "Gesamtzeit je Gericht. Leer = egal."
+        }
+      }
+    },
+    "preise_auffrischen": {
+      "name": "Normalpreise neu suchen",
+      "description": "Lässt deine KI sofort neu nach Normalpreisen suchen, für alle Zutaten ohne eigenen Preis. Läuft im Hintergrund; die Karte zeigt den Fortschritt."
+    },
+    "ergaenzen": {
+      "name": "Nährwerte und Fotos ergänzen",
+      "description": "Schätzt die Nährwerte gespeicherter Rezepte und sucht fehlende Fotos.",
+      "fields": {
+        "rezepte": {
+          "name": "Rezepte",
+          "description": "UIDs der Rezepte in der To-do-Liste (höchstens 6 je Aufruf)."
+        }
+      }
+    },
+    "was_kostet": {
+      "name": "Was kostet das heute",
+      "description": "Rechnet ein Rezept mit den heutigen Angeboten und Normalpreisen durch: Kosten der benutzten Mengen und Packungspreise.",
+      "fields": {
+        "titel": {
+          "name": "Titel",
+          "description": "Name des Rezepts (optional)."
+        },
+        "zutaten": {
+          "name": "Zutaten",
+          "description": "Eine Zeile je Zutat, z. B. 500 g Hackfleisch (höchstens 60)."
+        },
+        "maerkte": {
+          "name": "Supermärkte",
+          "description": "Ketten: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland. Ohne Angabe: aus „Haushalt & Angebote“."
+        },
+        "plz": {
+          "name": "Postleitzahl",
+          "description": "Für Ketten mit regionalen Angeboten. Ohne Angabe: aus „Haushalt & Angebote“."
+        }
+      }
+    }
+  }
+}

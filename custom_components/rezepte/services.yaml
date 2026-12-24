@@ -1,0 +1,263 @@
+aus_fotos:
+  fields:
+    fotos:
+      required: true
+      example: "20261221120000-ab12-1, 20261221120000-ab12-2"
+      selector:
+        text:
+          multiple: true
+    ersetzen:
+      required: false
+      selector:
+        text:
+aus_link:
+  fields:
+    url:
+      required: true
+      example: "https://www.chefkoch.de/rezepte/…"
+      selector:
+        text:
+          type: url
+angebote_holen:
+  fields:
+    maerkte:
+      required: false
+      example: "penny, lidl"
+      selector:
+        select:
+          multiple: true
+          options:
+            - label: Penny
+              value: penny
+            - label: Lidl
+              value: lidl
+            - label: Aldi Nord
+              value: aldi_nord
+            - label: Aldi Süd
+              value: aldi_sued
+            - label: Rewe
+              value: rewe
+            - label: Kaufland
+              value: kaufland
+    plz:
+      required: false
+      example: "30159"
+      selector:
+        text:
+aus_angeboten:
+  fields:
+    maerkte:
+      required: false
+      example: "penny, lidl"
+      selector:
+        select:
+          multiple: true
+          options:
+            - label: Penny
+              value: penny
+            - label: Lidl
+              value: lidl
+            - label: Aldi Nord
+              value: aldi_nord
+            - label: Aldi Süd
+              value: aldi_sued
+            - label: Rewe
+              value: rewe
+            - label: Kaufland
+              value: kaufland
+    plz:
+      required: false
+      example: "30159"
+      selector:
+        text:
+    personen:
+      required: false
+      example: 3
+      selector:
+        number:
+          min: 1
+          max: 12
+          mode: box
+    kinder:
+      required: false
+      example: 1
+      selector:
+        number:
+          min: 0
+          max: 11
+          mode: box
+    anzahl:
+      required: false
+      example: 5
+      selector:
+        number:
+          min: 1
+          max: 7
+          mode: box
+    budget:
+      required: false
+      example: 60
+      selector:
+        number:
+          min: 0
+          max: 2000
+          step: 1
+          mode: box
+          unit_of_measurement: "€"
+    geraete:
+      required: false
+      example: "herd, backofen, heissluftfritteuse"
+      selector:
+        select:
+          multiple: true
+          translation_key: geraete
+          options:
+            - herd
+            - backofen
+            - heissluftfritteuse
+            - mikrowelle
+            - kuechenmaschine
+            - schnellkochtopf
+            - grill
+    ernaehrung:
+      required: false
+      example: flexitarisch
+      selector:
+        select:
+          translation_key: ernaehrung
+          options:
+            - alles
+            - flexitarisch
+            - pescetarisch
+            - vegetarisch
+            - vegan
+    schwerpunkte:
+      required: false
+      example: "keto, eiweissreich"
+      selector:
+        select:
+          multiple: true
+          translation_key: schwerpunkte
+          options:
+            - keto
+            - ballaststoffreich
+            - eiweissreich
+            - viel_fleisch
+            - leicht
+            - schnell
+            - kinder
+            - vorkochen
+    ohne:
+      required: false
+      example: "fisch, schwein"
+      selector:
+        select:
+          multiple: true
+          translation_key: ohne
+          options:
+            - fisch
+            - meeresfruechte
+            - schwein
+            - alkohol
+            - laktose
+            - gluten
+            - nuesse
+            - ei
+    ausschliessen:
+      required: false
+      example: "Lasagne, Chili con Carne"
+      selector:
+        text:
+          multiple: true
+    wunsch:
+      required: false
+      example: "keine Pilze, gern asiatisch"
+      selector:
+        text:
+    eigene_rezepte:
+      required: false
+      default: true
+      selector:
+        boolean:
+    speichern:
+      required: false
+      default: false
+      selector:
+        boolean:
+    ziel:
+      required: false
+      selector:
+        select:
+          translation_key: ziel
+          options:
+            - egal
+            - abnehmen
+            - muskeln
+            - halten
+    kcal_tag:
+      required: false
+      selector:
+        number:
+          min: 1500
+          max: 4000
+          step: 50
+          unit_of_measurement: kcal
+    kochzeit:
+      required: false
+      selector:
+        number:
+          min: 10
+          max: 240
+          step: 5
+          unit_of_measurement: min
+    ab:
+      required: false
+      example: "2026-12-28"
+      selector:
+        date:
+
+ergaenzen:
+  fields:
+    rezepte:
+      required: true
+      selector:
+        text:
+          multiple: true
+preise_auffrischen:
+was_kostet:
+  fields:
+    titel:
+      required: false
+      example: "Lasagne"
+      selector:
+        text:
+    zutaten:
+      required: true
+      example: "500 g Hackfleisch, 1 Zwiebel"
+      selector:
+        text:
+          multiple: true
+    maerkte:
+      required: false
+      example: "penny, lidl"
+      selector:
+        select:
+          multiple: true
+          options:
+            - label: Penny
+              value: penny
+            - label: Lidl
+              value: lidl
+            - label: Aldi Nord
+              value: aldi_nord
+            - label: Aldi Süd
+              value: aldi_sued
+            - label: Rewe
+              value: rewe
+            - label: Kaufland
+              value: kaufland
+    plz:
+      required: false
+      example: "30159"
+      selector:
+        text:

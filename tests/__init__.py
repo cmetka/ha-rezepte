@@ -1,0 +1,1 @@
+"""Tests der Rezepte-Integration."""
