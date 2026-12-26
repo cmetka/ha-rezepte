@@ -187,7 +187,7 @@ async def test_einrichtung_mit_haushalt(hass: HomeAssistant) -> None:
         assert r["type"] is FlowResultType.FORM and r["step_id"] == "haushalt" and r["errors"] == {CONF_PLZ: "plz"}
         r = await hass.config_entries.flow.async_configure(r["flow_id"], {**haushalt, CONF_PLZ: "30159"})
         assert r["type"] is FlowResultType.CREATE_ENTRY
-        assert r["data"] == {CONF_TODO: "todo.rezepte", CONF_AI_TASK: "ai_task.x", **haushalt, CONF_PLZ: "30159", CONF_PREISE_FREIGABE: False}
+        assert r["data"] == {CONF_TODO: "todo.rezepte", CONF_AI_TASK: "ai_task.x", **haushalt, CONF_PLZ: "30159", CONF_PREISE_FREIGABE: True}
 
 
 async def test_haushalt_konfigurieren(hass: HomeAssistant, eingerichtet) -> None:

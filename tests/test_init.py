@@ -45,7 +45,7 @@ async def test_config_flow(hass: HomeAssistant) -> None:
         assert r["type"] is FlowResultType.FORM and r["step_id"] == "haushalt"
         r = await hass.config_entries.flow.async_configure(r["flow_id"], {})  # Haushalt ist optional
         assert r["type"] is FlowResultType.CREATE_ENTRY
-        assert r["data"] == {CONF_TODO: "todo.rezepte", CONF_AI_TASK: "ai_task.x", CONF_EINKAUFSLISTE: "todo.einkauf", CONF_PREISE_FREIGABE: False}
+        assert r["data"] == {CONF_TODO: "todo.rezepte", CONF_AI_TASK: "ai_task.x", CONF_EINKAUFSLISTE: "todo.einkauf", CONF_PREISE_FREIGABE: True}
         r = await hass.config_entries.flow.async_init(DOMAIN, context={"source": config_entries.SOURCE_USER})
         assert r["type"] is FlowResultType.ABORT
 

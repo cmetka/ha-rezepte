@@ -258,6 +258,10 @@ Vor dem Anschneiden ruhen lassen.
 Kategorien: Frühstück, Vorspeise, Suppe, Salat, Hauptgericht, Beilage, Dessert, Kuchen & Gebäck, Brot, Getränk, Snack,
 Sauce & Dip, Sonstiges.
 
+## 🖥️ Dashboard wird automatisch angelegt
+
+Bei der Einrichtung erstellt die Integration ein eigenes Dashboard **„Rezepte“** (Seitenleiste, Schnittsymbol) mit einer Startansicht inklusive Rezepte-Karte — hierzu ist nichts zu tun. Existiert schon ein Dashboard mit diesem Pfad (`rezepte`), wird es unberührt gelassen; eigene Bearbeitungen bleiben also erhalten. Wer es nicht mag, löscht es einfach über *Einstellungen → Dashboards*.
+
 ## 🛒 Preisdaten-Pipeline (Samstagslauf, optional)
 
 Unter `preisdaten/` liegt ein unabhängiger Job, der die Preisliste einmal pro Woche komplett frisch generiert:

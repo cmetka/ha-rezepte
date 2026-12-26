@@ -14,6 +14,7 @@ from . import preise
 from .angebote import MAERKTE, Standort, vorab_lesen
 from .card import async_register_card, async_remove_card
 from .const import CONF_MAERKTE, CONF_PLZ, CONF_PREISE_FREIGABE, DOMAIN
+from .dashboards import async_rezepte_dashboard
 from .erkennen import ki_entitaeten
 from .http import async_register_http
 from .services import async_register_services
@@ -40,6 +41,7 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
 async def async_setup_entry(hass: HomeAssistant, entry: RezepteConfigEntry) -> bool:
     """Eintrag laden: Karte bereitstellen und bei Optionsänderung neu laden."""
     await async_register_card(hass)
+    await async_rezepte_dashboard(hass)
     entry.async_on_unload(entry.add_update_listener(_async_update_listener))
     cfg = {**entry.data, **entry.options}
 

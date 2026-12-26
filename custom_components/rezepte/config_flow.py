@@ -139,7 +139,7 @@ def _schema_haushalt(werte: dict[str, Any]) -> vol.Schema:
     std = Haushalt()
     return vol.Schema(
         {
-            vol.Required(CONF_PREISE_FREIGABE, default=bool(werte.get(CONF_PREISE_FREIGABE))): _FREIGABE,
+            vol.Required(CONF_PREISE_FREIGABE, default=werte.get(CONF_PREISE_FREIGABE, True)): _FREIGABE,
             _vorschlag(werte, CONF_MAERKTE): _MAERKTE,
             _vorschlag(werte, CONF_PLZ): _PLZ,
             _vorschlag(werte, CONF_PERSONEN, std.personen): _PERSONEN,
