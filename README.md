@@ -258,6 +258,21 @@ Vor dem Anschneiden ruhen lassen.
 Kategorien: Frühstück, Vorspeise, Suppe, Salat, Hauptgericht, Beilage, Dessert, Kuchen & Gebäck, Brot, Getränk, Snack,
 Sauce & Dip, Sonstiges.
 
+## 🛒 Preisdaten-Pipeline (Samstagslauf, optional)
+
+Unter `preisdaten/` liegt ein unabhängiger Job, der die Preisliste einmal pro Woche komplett frisch generiert:
+
+- **`prospekte_export.py`** liest die gescannten Prospekte aus HA (`.storage/rezepte.prospekte`), normalisiert Artikelnamen (Synonyme via `synonyme.json`) und schreibt `marktpreise.csv` mit `# SECTION offerte`/`# SECTION statisch` inkl. Gültigkeit je Markt.
+- **`ha_preise_import.py`** spiegelt die Liste zurück in den Ordner eigener Listen (`<config>/rezepte/preise/marktpreise.csv`) — die Integration übernimmt sie ohne Neustart; abgelaufene Angebote fallen automatisch auf den Normalpreis zurück.
+- **`samstagslauf.sh`** verkettet beides inkl. Plausibilitätsprüfung, Commit und Smoke-Test der App-URL.
+
+Verbindung zum HA-Host steckt nur in Umgebungsvariablen (keine IPs im Code):
+```bash
+export HA_HOST=homeassistant.local HA_SSH_USER=hassio HA_SSH_KEY=~/.ssh/id_ed25519
+./preisdaten/samstagslauf.sh
+```
+Beispiel einer generierten Liste: `dashboards/beispiel_marktpreise.csv`. Das fertige Dashboard liegt als `dashboards/rezepte_dashboard.yaml` bereit, die Frontend-Karte ebenso (`dashboards/rezepte-card.js` inkl. Assets in `dashboards/rezepte-assets/`) — identisch mit der Kopie im Integration-Paket `frontend/`.
+
 ## Datenschutz
 
 - Fotos liegen in deinem Home Assistant (`/media/rezepte`). Zur Erkennung gehen sie an die KI, die du ausgewählt hast.

@@ -1,0 +1,10 @@
+# Beispiel-Dashboard (Storage-Mode, View „Rezepte" als Panel):
+# Eine Karte, die Alles rendert. Unter Einstellungen → Dashboards → „Als YAML übernehmen"
+# oder in configuration.yaml mit `lovelace: mode: storage` + manueller Ansicht.
+views:
+  - title: Rezepte
+    path: rezepte
+    type: panel
+    subview: true
+    cards:
+      - type: custom:rezepte-card

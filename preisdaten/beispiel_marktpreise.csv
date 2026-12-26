@@ -1,0 +1,390 @@
+# ha-rezepte prospekte-export 2026-12-26T08:00:19Z
+# MARKT lidl gueltig_bis 2026-12-26
+# MARKT rewe gueltig_bis 2026-12-26
+# SECTION offerte
+ananas;lidl;Ananas, lose;1.29;1000;g
+ananas;lidl;Ananas Scheiben;1.59;850;ml
+baguette;lidl;Bauernbaguette;0.59;300;g
+butter;lidl;Butter;0.88;250;g
+cherrytomaten;lidl;Dattelcherrytomaten;1.35;500;g
+erdbeeren;lidl;Erdbeeren;1.99;250;g
+feldsalat;lidl;Feldsalat;0.95;150;g
+fischstäbchen;lidl;Fischstäbchen;4.99;900;g
+forelle;lidl;Ganze Lachsforelle;4.99;642;g
+frischkäse;lidl;Frischkäse;1.59;300;g
+gewürzgurken;lidl;Gewürzgurken Auslese;0.99;720;ml
+gnocchi;lidl;Pfannen Gnocchi;1.99;300;g
+gouda;lidl;Käsescheiben XXL;2.39;225;g
+himbeeren;lidl;Himbeeren;1.79;125;g
+matjes;lidl;Backfisch/Matjesfilets XXL;3.49;310;g
+melone;lidl;Galiamelone;1.99;1000;g
+naturjoghurt;lidl;Der Große Joghurt;0.35;225;g
+oliven;lidl;Oliven;0.99;340;g
+pfirsiche;lidl;Nektarinen;2.29;500;g
+raclettekäse;lidl;Raclette Käse Classic;3.49;400;g
+räucherlachs;lidl;Schottischer Räucherlachs;7.99;300;g
+salatgurke;lidl;Bauerngurken;2.49;750;g
+schlagsahne;lidl;Schlagsahne;0.69;200;g
+silberzwiebeln;lidl;Silberzwiebeln/Mixed Pickles;1.29;300;g
+tomaten;lidl;Romatomaten;0.99;500;g
+weintrauben;lidl;Dunkle, kernlose Trauben;2.19;500;g
+wiener würstchen;lidl;Delikatess Wiener Würstchen;5.29;1000;g
+baguette;rewe;Baguette- oder Ring-Salami;2.29;100;g
+birnen;rewe;Grüne Bio Tafelbirnen;29.8;1000;g
+butter;rewe;Kräuter-Butter;149;1000;g
+butterkäse;rewe;Butterkäse;1.79;100;g
+ganzes hähnchen;rewe;Maishähnchenschenkel;6.99;1000;g
+gewürzgurken;rewe;Gewürzgurken;49.7;1000;g
+gnocchi;rewe;Gefüllte Gnocchi;59.7;1000;g
+gouda;rewe;Gouda jung;0.89;100;g
+grieß;rewe;Grießpudding;24.4;1000;g
+hackfleisch gemischt;rewe;Hackfleisch gemischt;99.6;1000;g
+honig;rewe;Filoncino Walnuss-Honig;49.8;1000;g
+hähnchenbrustfilet;rewe;Frisches Hähnchenbrustfilet XXL;99.9;1000;g
+ingwer;rewe;Ingwer Shot;12.72;1000;ml
+kartoffelknödel;rewe;Sonntagsknödel;35.8;1000;g
+kartoffeln;rewe;Bio Speisekartoffeln;12.6;1000;g
+kochsahne;rewe;Kochsahne;51.6;1000;g
+kräuterbutter;rewe;Baguette Kräuterbutter;61.9;1000;g
+lachsfilet (tk);rewe;Kasseler Lachs;0.99;100;g
+matjes;rewe;Edle Matjesfilets Nordische Art oder Sahne Heringsfilets;83;1000;g
+melone;rewe;Cantaloupe Melone;79.5;1000;g
+müsli;rewe;Hafer-Porridge oder Hafer-Müsli;66.4;1000;g
+naturjoghurt;rewe;Feinjoghurt;46;1000;g
+oliven;rewe;Nocellara Oliven;147.4;1000;g
+paprika;rewe;Fusion Peanuts Paprika Flamed Style oder Erdnüsse geröstet &;112.7;1000;g
+raclettekäse;rewe;Raclette Käse;1.19;100;g
+reibekäse;rewe;Finello Reibekäse;99.3;1000;g
+ricotta;rewe;Ricotta;47.6;1000;g
+roggenbrot;rewe;Unsere Goldstücke 6 Dinkelbrötchen tiefgefroren oder Unsere ;47.4;1000;g
+süßkartoffeln;rewe;Süßkartoffeln;2.22;1000;g
+tomaten;rewe;Polpa feinstes Tomaten-fruchtfleisch;27.8;1000;g
+wiener würstchen;rewe;Wiener Würstchen;0.77;100;g
+zwiebeln;rewe;Süße Speisezwiebeln;2.49;1000;g
+äpfel;rewe;Pfirsich in Apfel;58.4;1000;g
+# SECTION statisch
+Backpulver;aldi_nord;albona backpulver;0.29;150;g
+Backpulver;edeka;gut guenstig backpulver;0.29;150;g
+Backpulver;lidl;belbake backpulver 10 er;0.55;150;g
+Backpulver;penny;penny backpulver 10 stk;0.65;150;g
+Backpulver;rewe;rewe beste wahl backmehl mit backpulver 1kg;0.89;1000;g
+Bacon;aldi_nord;soelde brotzeit bacon;0.89;100;g
+Bacon;edeka;popp feinkost ei bacon salat;1.29;150;g
+Bacon;lidl;crusti croc bacon snack;0.75;100;g
+Bacon;penny;muehlenhof bacon;1.69;250;g
+Bacon;rewe;popp feinkost ei bacon salat;0.99;150;g
+Baguette;aldi_nord;goldaehren franzoesisches steinofen baguette 250g;1.19;250;g
+Baguette;edeka;gut guenstig weizen baguette 300g;0.69;300;g
+Baguette;lidl;grafschafter lidl franzoesisches steinofen baguette 250g;1.19;250;g
+Baguette;netto;lieblings steinofen baguette 250g;1.19;250;g
+Baguette;rewe;ja steinofen baguette 250g;1.29;250;g
+Balsamico;edeka;edeka bio aceto balsamico di modena 500 ml;2.49;500;ml
+Balsamico;netto;mondo italiano aceto balsamico di modena igp 500ml;1.69;500;ml
+Bandnudeln;aldi_nord;gourmet bandnudeln;1.39;500;g
+Bandnudeln;edeka;gut guenstig frischei bandnudeln 500g;1.19;500;g
+Bandnudeln;lidl;combino bandnudeln;0.69;500;g
+Bandnudeln;penny;gutskrone penny bandnudeln;0.85;500;g
+Bandnudeln;rewe;rewe nudeln bandnudeln;1.19;500;g
+Bratwurst;aldi_nord;boeklunder bruzzl kracher gefluegel bratwurst;1.99;540;g
+Bratwurst;edeka;gut guenstig frische grobe bratwurst;1.79;400;g
+Bratwurst;lidl;wolf thueringer rostbratwurst;3.19;1000;g
+Bratwurst;netto;gmyrek rostbratwurst;2.69;1000;g
+Bratwurst;penny;eberswalder rostbratwurst;3.49;1000;g
+Bratwurst;rewe;zimbo grillhelden thueringer rostbratwurst;2.49;400;g
+Brokkoli;penny;brokkoli foliert frisch;1.69;500;g
+Butter;aldi_nord;milsani o grady irische butter 250g;1.79;250;g
+Butter;edeka;rama mit butter 70 fett;1.79;225000;g
+Butter;lidl;kerrygold original irische butter 250g;0.99;250;g
+Butter;netto;gutes land deutsche markenbutter 250g;0.85;250;g
+Butter;penny;rama mit butter 70 fett;1.89;225000;g
+Butter;rewe;rama mit butter 70 fett;1.79;225000;g
+Champignons;edeka;edeka herzstuecke mini champignons 1 wahl ganze koepfe;4.49;850.379;ml
+Champignons;lidl;freshona champignons 3 wahl 314ml;0.65;314;ml
+Champignons;netto;beste ernte champignons 3 wahl;0.79;425;ml
+Champignons;rewe;dreistern jaegertopf mit champignons 800g;3.89;800;g
+Cherrytomaten;lidl;dattel cherrytomaten;2.39;500;g
+Crème fraîche;aldi_nord;milsani creme fraiche;0.99;200;g
+Crème fraîche;edeka;schwarzwaldmilch lac creme fraiche 150 g;0.59;150;g
+Crème fraîche;lidl;milbona creme fraiche;0.99;200;g
+Crème fraîche;netto;genuss welt kartoffelsalat mit creme fraiche 1kg;2.29;1000;g
+Crème fraîche;penny;louis dor creme fraiche;0.39;200;g
+Crème fraîche;rewe;ja kartoffelsalat mit creme fraiche 1000g;2.19;1000;g
+Fusilli;aldi_nord;gut bio fusilli 500g;0.85;500;g
+Fusilli;edeka;edeka bio fusilli 500 g;0.85;500;g
+Fusilli;netto;mondo italiano fusilli 500g;0.59;500;g
+Fusilli;penny;san fabio fusilli 500g;0.59;500;g
+Fusilli;rewe;delverde integrale bio fusilli 500g;2.19;500;g
+Gnocchi;edeka;edeka herzstuecke gnocchi 500g;1.49;500;g
+Gnocchi;netto;mondo italiano gnocchi 600g;1.99;600;g
+Gnocchi;penny;penny ready frische gnocchi 600g;1.49;600;g
+Gnocchi;rewe;de cecco gnocchi 500g;1.49;500;g
+Gouda;aldi_nord;golden cheese kaese gouda;1.99;750.943;g
+Gouda;edeka;edeka mibell gouda;1.19;200;g
+Gouda;lidl;biotrend bio gouda;1.79;904.04;g
+Gouda;netto;fuer den kleinen kauf gouda;0.69;150;g
+Gouda;penny;lindenhof gouda;1.99;2010.1;g
+Gouda;rewe;ja deutscher gouda;3.99;1000;g
+Hackfleisch gemischt;aldi_nord;meine metzgerei frisches hackfleisch gemischt;3.79;500;g
+Hackfleisch gemischt;edeka;hackfleisch gemischt;4.99;1000;g
+Hackfleisch gemischt;lidl;landjunker hackfleisch gemischt;6.78;1500;g
+Hackfleisch gemischt;netto;hackplus zubereitung aus hackfleisch gemischt;2.19;400;g
+Hackfleisch gemischt;penny;line hackfleisch gemischt;2.29;400;g
+Hackfleisch gemischt;rewe;wilhelm brandenburg hackfleisch gemischt;1.89;250;g
+Haferflocken;aldi_nord;ideal haferflocken;0.39;500;g
+Haferflocken;edeka;holstenmuehle haferflocken;0.49;500;g
+Haferflocken;lidl;nordwaldtaler haferflocken;0.39;500;g
+Haferflocken;netto;viva vital kernige haferflocken;0.39;500;g
+Haferflocken;penny;puda haferflocken;0.35;500;g
+Haferflocken;rewe;hahne bio haferflocken;0.55;500;g
+Halloumi;edeka;edeka herzstuecke halloumi 225g;2.49;225;g
+Halloumi;lidl;eridanous halloumi;2.49;225;g
+Halloumi;netto;gazi halloumi grillkaese;2.99;250;g
+Halloumi;penny;mitakos halloumi 225g;2.49;225;g
+Halloumi;rewe;marka hellas halloumi grillkaese aus zypern;2.59;225;g
+Honig;penny;prima kost honig senf;0.79;200;ml
+Honig;rewe;bienenwirtschaft meissen dreierlei honig waldhonig bluetentracht gebirgsbluete;2.99;201000;g
+Kartoffeln;aldi_nord;speisekartoffeln deutschland;0.92;4000;g
+Kartoffeln;edeka;mecklenburger kueche erbspueree mit kartoffeln;1.19;133000;g
+Kartoffeln;lidl;speisekartoffeln deutschland;0.85;2500;g
+Kartoffeln;netto;speisekartoffeln deutschland;1.99;10000;g
+Kartoffeln;penny;speisekartoffeln deutschland;1.49;2500;g
+Kartoffeln;rewe;pfanni stampfkartoffeln;2.49;183000;g
+Ketchup;aldi_nord;heinz tomato ketchup 1170ml;2.99;1170;ml
+Ketchup;edeka;gut guenstig tomaten ketchup;1.49;500;ml
+Ketchup;lidl;heinz tomato ketchup;1.99;875;ml
+Ketchup;netto;heinz tomato ketchup;1.49;450;ml
+Ketchup;penny;penny tomaten ketchup;1.29;500;ml
+Ketchup;rewe;bulls eye tomaten ketchup getrocknete tomaten;4.99;425000;ml
+Kochschinken;edeka;gut guenstig kochschinken;1.39;200;g
+Kochschinken;lidl;dulano delikatess hinterkochschinken;1.49;150;g
+Kochschinken;netto;hofmaier haehnchen kochschinken;1.49;170;g
+Kochschinken;penny;penny haehnchen kochschinken;2.49;200;g
+Kochschinken;rewe;ja delikatess kochschinken 200g;1.49;200;g
+Kokosmilch;penny;taste of asia kokosmilch light;1.19;400;ml
+Kokosmilch;rewe;ja kokosmilch 400g;0.99;400;g
+Langkornreis;edeka;wingert foods huhn suess sauer mit langkornreis;2.79;375000;g
+Langkornreis;rewe;maggi tomatensuppe mit langkornreis;0.99;750;ml
+Mandeln;aldi_nord;oster phantasie fruehlings mandeln;1.49;200;g
+Mandeln;edeka;delta mandeln;0.79;268;g
+Mandeln;lidl;sirius lidl mandeln;0.49;200;g
+Mandeln;netto;froehliche osterzeit kokos mandeln;0.89;125;g
+Mandeln;penny;puda suesse mandeln;0.45;100;g
+Mandeln;rewe;bruno gelato gelato gebrannte mandeln tiefgekuehlt;3.49;900;ml
+Mayonnaise;aldi_nord;delikato salat mayonnaise;1.49;500;ml
+Mayonnaise;edeka;gut guenstig salat mayonnaise;1.59;500;ml
+Mayonnaise;lidl;vita dor delikatess mayonnaise;0.99;500;ml
+Mayonnaise;netto;delique salat mayonnaise;0.69;500;ml
+Mayonnaise;penny;aromico salat mayonnaise;0.89;500;ml
+Mayonnaise;rewe;ja delikatess mayonnaise 500ml;1.69;500;ml
+Milch;aldi_nord;milsani frische fettarme milch 15 1l;0.99;1000;ml
+Milch;lidl;milbona haltbare fettarme milch 15 1l;0.85;1000;ml
+Milch;netto;hansano frische fettarme milch;0.69;1000;ml
+Milch;rewe;osterland frische fettarme milch;0.75;1000;ml
+Mozzarella;aldi_nord;casale fresco mozzarella;0.89;255;g
+Mozzarella;edeka;edeka lust auf leicht mozzarella;0.55;250;g
+Mozzarella;lidl;linessa mozzarella;0.55;200;g
+Mozzarella;netto;galbani santa lucia mozzarella;0.66;220;g
+Mozzarella;penny;line mozzarella;0.55;220;g
+Mozzarella;rewe;rewe beste wahl mini mozzarella;0.79;255;g
+Naturjoghurt;aldi_nord;weihenstephan naturjoghurt 15 fett;1.39;500;g
+Naturjoghurt;edeka;berchtesgadener land naturjoghurt mild 15 fett;1.09;500;g
+Naturjoghurt;lidl;landliebe naturjoghurt mild;0.35;200;g
+Naturjoghurt;netto;OEmuer stichfester naturjoghurt;1.65;1000;g
+Naturjoghurt;penny;elite fettarmer naturjoghurt;0.49;500;g
+Naturjoghurt;rewe;mark brandenburg naturjoghurt 35;0.99;500;g
+Oliven;aldi_nord;kings crown aldi nord hojiblanca schwarze oliven;0.79;370;ml
+Oliven;edeka;feinkost dittmann schwarze oliven ohne stein;2.59;125000;g
+Oliven;lidl;baresa gruene oliven entsteint;0.69;340;g
+Oliven;netto;las cuarenta spanische oliven geschwaerzt;0.69;340;g
+Oliven;penny;sancho oliven gruen mit paprika;0.79;450;g
+Oliven;rewe;feinkost dittmann schwarze oliven mit stein;1.59;85000;g
+Paniermehl;aldi_nord;albona paniermehl;0.75;1000;g
+Paniermehl;edeka;guthaus paniermehl;0.49;400;g
+Paniermehl;lidl;gut frielingshof paniermehl;0.85;1000;g
+Paniermehl;netto;kornmuehle paniermehl 1kg;1.49;1000;g
+Paniermehl;penny;baeckerkroenung paniermehl;0.79;1000;g
+Paniermehl;rewe;ja paniermehl 1kg;1.69;1000;g
+Paprika;aldi_nord;paprika rot beutel;1.39;500;g
+Paprika;edeka;paprika rot lose;1.11;500;g
+Paprika;lidl;paprika mix frisch;1.99;500;g
+Paprika;netto;paprika mix frisch;1.49;500;g
+Paprika;penny;paprika rot beutel;1.49;500;g
+Paprika;rewe;paprika mix frisch;2.19;500;g
+Passierte Tomaten;aldi_nord;kings crown passierte tomaten 500g;0.65;500;g
+Passierte Tomaten;edeka;oro di parma passierte tomaten kraeuter;1.49;425000;ml
+Passierte Tomaten;lidl;freshona passierte tomaten;0.35;500;g
+Passierte Tomaten;netto;beste ernte passierte tomaten;0.39;500;ml
+Passierte Tomaten;penny;fioccini penny passierte tomaten;0.35;500;g
+Passierte Tomaten;rewe;oro di parma passierte tomaten kraeuter;1.49;425000;ml
+Penne;edeka;edeka bio vollkorn penne 500 g;0.85;500;g
+Penne;lidl;combino penne rigate 500g;0.69;500;g
+Penne;netto;mondo italiano penne rigate 500g;0.79;500;g
+Penne;rewe;ja penne rigate 500g;0.69;500;g
+Pesto;aldi_nord;casa morando pesto calabrese;1.19;190;g
+Pesto;edeka;gut guenstig pesto alla genovese;0.99;190;g
+Pesto;lidl;baresa pesto alla calabrese 190g;0.99;190;g
+Pesto;netto;mondo italiano holzofen pizza pollo e pesto;1.99;387;g
+Pesto;penny;san fabio pesto rosso;0.89;190.171;g
+Pesto;rewe;ja pesto alla calabrese 190g;0.99;190;g
+Pfeffer;aldi_nord;gut bio schwarzer pfeffer;1.49;40;g
+Pfeffer;edeka;arla frischkaese buko rosa schwarzer pfeffer;1.99;200;g
+Pfeffer;lidl;boursin frischkaese schwarzer pfeffer 150g;1.59;150;g
+Pfeffer;penny;leerdammer schwarzer pfeffer chili scheiben 48 140 g;2.89;100;g
+Pfeffer;rewe;leerdammer schwarzer pfeffer chili scheiben 48 140 g;2.49;140;g
+Pizzateig;aldi_nord;pizza casa fertig pizzateig;1.79;600;g
+Pizzateig;edeka;gutgUEnstig pizzateig xxl 550 g;1.29;550;g
+Pizzateig;lidl;belbake pizzateig;0.99;450;g
+Pizzateig;netto;genuss welt pizzateig xxl 550g;1.29;550;g
+Pizzateig;penny;san fabio pizzateig mit sauce;1.59;600;g
+Pizzateig;rewe;rewe pizzateig;0.99;450;g
+Puderzucker;aldi_nord;diadem puderzucker 250g;0.39;250;g
+Puderzucker;edeka;sweet family nordzucker puderzucker;0.29;250;g
+Puderzucker;lidl;diamant puderzucker 250g;0.39;250;g
+Puderzucker;netto;sweet family nordzucker puderzucker;0.29;250;g
+Puderzucker;penny;puda puderzucker;0.29;250;g
+Puderzucker;rewe;ja puderzucker 250g;0.49;250;g
+Putenbrust;netto;viva vital putenbrust;1.99;350;g
+Putenbrust;penny;juwel penny putenbrustfilet;2.65;500;g
+Rindergulasch;aldi_nord;bauernschmaus rindergulasch;1.49;400;g
+Rindergulasch;edeka;du darfst rindergulasch;2.59;400;g
+Rindergulasch;lidl;landjunker rindergulasch;3.87;500;g
+Rindergulasch;netto;biobio rindergulasch;4.49;400;g
+Rindergulasch;penny;dinner fee penny rindergulasch;1.79;480;g
+Rindergulasch;rewe;wingert rindergulasch;1.99;480;g
+Rinderhackfleisch;aldi_nord;bauernglueck rinderhackfleisch;2.69;500;g
+Rinderhackfleisch;edeka;edeka kartoffelauflauf rinderhackfleisch;1.48;400;g
+Rinderhackfleisch;lidl;oldenlaender rinderhackfleisch;2.25;500;g
+Rinderhackfleisch;netto;viva vital rinderhackfleisch zubereitung;1.99;350;g
+Rinderhackfleisch;rewe;ja penne bolognese tomatensauce mit rinderhackfleisch 750g;2.99;750;g
+Rote Linsen;aldi_nord;orient spezialitaeten rote linsen;0.99;500;g
+Rote Linsen;edeka;edeka bio rote linsen;1.45;500;g
+Rote Linsen;netto;bio bio rote linsen 500g;1.45;500;g
+Rote Linsen;penny;naturgut bio rote linsen;1.29;500;g
+Rote Linsen;rewe;edeka bio rote linsen;1.75;500;g
+Rote Zwiebeln;aldi_nord;rote zwiebeln frisch;0.77;0.5;g
+Rote Zwiebeln;edeka;rote zwiebeln frisch;1.54;0.5;g
+Rote Zwiebeln;lidl;rote zwiebeln frisch;1.99;0.5;g
+Rote Zwiebeln;penny;rote zwiebeln frisch;1.29;0.5;g
+Rote Zwiebeln;rewe;rote zwiebeln frisch;1.29;0.5;g
+Rotwein;aldi_nord;rebenschoppen rotwein;1.39;1000;ml
+Rotwein;edeka;reben thaler rotwein;1.29;1000;ml
+Rotwein;lidl;lidl rotwein tetra 15l;1.99;1500;ml
+Rotwein;netto;vino d italia rotwein;1.99;1500;ml
+Rotwein;penny;elite rotwein mousse;0.39;75;g
+Rotwein;rewe;wappenlese rotwein;1.59;1500;ml
+Salami;aldi_nord;pizza ah steinofenpizza salami 3 x 350g;3.99;1050;g
+Salami;edeka;gutgUEnstig steinofenpizza edelsalami 1050 g 3er;3.99;1050;g
+Salami;lidl;trattoria alfredo baguettes salami 750g;2.99;750;g
+Salami;netto;genuss welt baguettes salami 750g;2.99;750;g
+Salami;penny;gustoria baguettes salami 6 x 125g;2.99;750;g
+Salami;rewe;ja steinofen pizza salami 3x350g;3.99;1050;g
+Saure Sahne;aldi_nord;milsani saure sahne 10 fett 200g;0.59;200;g
+Saure Sahne;edeka;gut guenstig saure sahne;0.4;200;g
+Saure Sahne;lidl;milbona saure sahne 200g;0.59;200;g
+Saure Sahne;netto;gutes land saure sahne;0.49;200;g
+Saure Sahne;penny;campus saure sahne;0.33;200;g
+Saure Sahne;rewe;ja saure sahne 200g;0.59;200;g
+Schlagsahne;aldi_nord;milsani aldi schlagsahne 30;0.89;200;g
+Schlagsahne;edeka;gut guenstig haltbare schlagsahne 200g;0.89;200;g
+Schlagsahne;lidl;milbona laktosefreie haltbare schlagsahne 200g;0.99;200;g
+Schlagsahne;netto;gutes land h schlagsahne 200g;0.89;200;g
+Schlagsahne;rewe;ja h schlagsahne 200g;0.89;200;g
+Schmand;aldi_nord;milsa haltbarer schmand;0.35;200;g
+Schmand;edeka;conditorei coppenrath wiese cafeteria kuchen pfirsich schmand tiefgekuehlt;5.99;605000;g
+Schmand;lidl;belbake mandarinen schmand kuchen;1.69;460;g
+Schmand;netto;sweet delight omas bester schmand erdbeer kuchen;2.29;550;g
+Schmand;penny;campus schmand;0.33;200;g
+Schmand;rewe;conditorei coppenrath wiese cafeteria kuchen pfirsich schmand tiefgekuehlt;5.49;605000;g
+Schweinefilet;aldi_nord;bauernglueck schweinefilet medaillons;3.49;400;g
+Schweinefilet;lidl;deluxe schweinefilet;7.77;1000;g
+Schweinefilet;netto;gut ponholz schweinefiletkoepfe;3.41;427;g
+Schweinefilet;penny;best moments schweinefilet;8.99;1000;g
+Schweinefilet;rewe;rewe feine welt schweinefilet in pfefferrahmsauce;7.77;700;g
+Schweinegeschnetzeltes;aldi_nord;kitchenette schweinegeschnetzeltes;1.69;400;g
+Schweinegeschnetzeltes;edeka;gut guenstig schweinegeschnetzeltes schweizer art;1.79;450;g
+Schweinegeschnetzeltes;lidl;oldenlaender schweinegeschnetzeltes;2.99;500;g
+Schweinegeschnetzeltes;netto;gut ponholz schweinegeschnetzeltes;2.29;500;g
+Schweinegeschnetzeltes;penny;heinz wille penny schweinegeschnetzeltes;1.99;400;g
+Schweinegeschnetzeltes;rewe;schweinegeschnetzeltes;6.98;1000;g
+Schweinegulasch;aldi_nord;meine metzgerei frisches schweinegulasch 500g;3.99;500;g
+Schweinegulasch;edeka;buss schweinegulasch;1.99;400;g
+Schweinegulasch;lidl;coquette schweinegulaschtopf;1.99;800;g
+Schweinegulasch;netto;gut ponholz gourmet schweinegulasch;2.49;500;g
+Schweinegulasch;penny;theas beste schweinegulasch mit nudeln;1.29;800;g
+Schweinegulasch;rewe;rewe beste wahl schweinegulasch;2.79;350;g
+Schweinehackfleisch;aldi_nord;meine metzgerei frisches schweinehackfleisch;2.49;500;g
+Schweinehackfleisch;lidl;oldenlaender schweinehackfleisch;1.99;500;g
+Schweineschnitzel;aldi_nord;soelde pfannenlecker schweineschnitzel;1.99;300;g
+Schweineschnitzel;edeka;gourmeat schweineschnitzel;4.29;750;g
+Schweineschnitzel;netto;gut ponholz schweineschnitzel;3.59;600;g
+Schweineschnitzel;penny;heinz wille penny schweineschnitzel;3.19;500;g
+Schweineschnitzel;rewe;lutz schweineschnitzel wiener art xxl;2.19;250;g
+Senf;aldi_nord;delikato delikatess senf mittelscharf 250ml;0.59;250;ml
+Senf;lidl;winarom delikatess senf;0.29;250;ml
+Senf;netto;delique bayerischer hausmacher senf suess;0.49;250;ml
+Senf;penny;timbu senf;0.29;250;ml
+Senf;rewe;roleski musztarda senf;1.29;175000;g
+Sojasauce;aldi_nord;kikkoman bio sojasauce 150ml;2.39;150;ml
+Spaghetti;aldi_nord;la finesse aldi spaghetti 358g;1.59;400;g
+Spaghetti;edeka;edeka bio vollkorn spaghetti 500 g;0.85;500;g
+Spaghetti;lidl;bragagnolo spaghetti 1000g;2.19;1000;g
+Spaghetti;netto;mondo italiano spaghetti 500g;0.59;500;g
+Spaghetti;penny;san fabio spaghetti 500g;0.59;500;g
+Spaghetti;rewe;ja spaghetti 500g;0.69;500;g
+Speisequark;aldi_nord;milsa speisequark;0.67;500;g
+Speisequark;edeka;gut guenstig speisequark laktosefrei;0.49;250;g
+Speisequark;lidl;ein gutes stueck heimat speisequark;0.49;250;g
+Speisequark;netto;leicht und fit speisequark;0.55;500;g
+Speisequark;penny;campus speisequark;0.55;500;g
+Speisequark;rewe;rewe beste wahl speisequark magerstufe;0.4;250;g
+Tofu;lidl;vemondo bio tofu natur;2.19;400;g
+Tofu;netto;biobio tofu natur;1.85;358.527;g
+Tofu;penny;naturgut bio tofu natur;1.85;400;g
+Tofu;rewe;rewe bio vegan tofu natur 2x200g;2.19;400;g
+Tomaten;aldi_nord;mini rispentomaten;0.99;300;g
+Tomaten;edeka;rispentomaten schale;0.5;201;g
+Tomaten;lidl;fleischtomaten;2.19;1000;g
+Tomaten;netto;mini rispentomaten;0.99;500;g
+Tomaten;penny;rispentomaten schale;1.49;1000;g
+Tomaten;rewe;rispentomaten schale;4.99;500;g
+Tomatenmark;aldi_nord;delikato tomatenmark;0.49;200;g
+Tomatenmark;edeka;gutgUEnstig tomatenmark 70 g;0.29;70;g
+Tomatenmark;lidl;lidl tomatenmark;0.39;200;g
+Tomatenmark;netto;netto tomatenmark beste ernte;0.45;200;g
+Tomatenmark;penny;oro di parma tomatenmark;1.19;4500;g
+Tomatenmark;rewe;tat tomatenmark 830g;2.99;830;g
+Tortellini;rewe;rewe beste wahl tortellini schinken;1.39;400;g
+Tortilla-Wraps;lidl;el tequito tortilla wraps;0.99;370;g
+Tortilla-Wraps;penny;wrapidoz weizen tortilla wraps;1.19;360;g
+Vanillezucker;aldi_nord;albona vanillezucker;0.25;120;g
+Weizenmehl;aldi_nord;back family weizenmehl type 405 1kg;0.59;1000;g
+Weizenmehl;edeka;gut guenstig weizenmehl type 405 1000g;0.59;1000;g
+Weizenmehl;lidl;grafschafter lidl weizenmehl;0.45;1000;g
+Weizenmehl;netto;kornmuehle netto weizenmehl;0.59;1000;g
+Weizenmehl;penny;puda weizenmehl type 405 1kg;0.25;1000;g
+Weizenmehl;rewe;ja weizenmehl type 405 1kg;0.59;1000;g
+Zartbitterschokolade;rewe;lambertz bio 3 korn AEhren mit zartbitterschokolade vegan 175g;2.19;175000;g
+Zimt;edeka;koelln knusprige haferkissen zimt 275g;3.49;275000;g
+Zimt;lidl;milbona high protein griesspudding zimt 200g;0.69;200;g
+Zimt;penny;douceur weihnachtsmann mandel zimt 105g;2.49;105;g
+Zimt;rewe;koelln knusprige haferkissen zimt 275g;2.99;275000;g
+Zitronen;aldi_nord;zitronen frisch;0.69;500;g
+Zitronen;netto;bio zitronen;0.69;500;g
+Zitronen;penny;zitronen frisch;0.55;500;g
+Zucchini;aldi_nord;zucchini frisch;1.69;1000;g
+Zucchini;edeka;zucchini frisch;1;1000;g
+Zucchini;lidl;zucchini frisch;2.49;1000;g
+Zucchini;netto;zucchini frisch;2.49;1000;g
+Zucchini;penny;bio zucchini frisch;1.69;500;g
+Zucchini;rewe;zucchini frisch;3.79;1000;g
+Zucker;aldi_nord;river cola mix 0 zucker 15l;0.49;1500;ml
+Zucker;edeka;diamant einmachzucker 1kg;2.29;1e+06;g
+Zucker;lidl;suedzucker gelier zucker 1 plus 1 1000g;0.65;1000;g
+Zucker;netto;suedzucker wuerfel zucker 1kg;1.29;1000;g
+Zucker;penny;natur gut bio ruebenzucker 1000 g;1.49;1000;g
+Zucker;rewe;goenrgy disco crumble zucker 05l einweg;1.49;5000;ml
+Zwiebeln;edeka;speisezwiebeln;2.99;1000;g
+Zwiebeln;lidl;speisezwiebeln;1.19;1000;g
+Zwiebeln;netto;speisezwiebeln;0.69;2000;g
+Zwiebeln;penny;speisezwiebeln;1.69;2000;g
+Zwiebeln;rewe;speisezwiebeln;0.89;1000;g

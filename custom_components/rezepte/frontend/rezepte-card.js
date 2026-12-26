@@ -431,9 +431,37 @@ class RezepteCard extends HTMLElement {
     clearInterval(this._wachTakt);
     this._wachTakt = setInterval(() => this._wachPruefen(), 60000);
     this._wachPruefen();
+    // Pfeil „Zurück“ in der Kopfzeile von HA: nur einen Schritt in der Karte zurück (seit 2026-12-25).
+    // Auf der Startseite der Karte geht der Klick durch, dann geht HA einen Schritt im Verlauf zurück (seit 26.12. ohne back_path).
+    window.removeEventListener("click", this._haZurueck, true);
+    this._haZurueck = (ev) => {
+      if (!this.isConnected || !this.offsetParent) return;
+      const pfad = ev.composedPath();
+      if (pfad.includes(this)) return;
+      if (!pfad.some((el) => el.tagName === "HUI-ROOT")) return;
+      if (!pfad.some((el) => /^HA-ICON-BUTTON-(ARROW-)?PREV$/.test(el.tagName || ""))) return;
+      if (this._zurueck()) { ev.preventDefault(); ev.stopImmediatePropagation(); }
+    };
+    window.addEventListener("click", this._haZurueck, true);
+    // „Karte ist zu sehen“ alle 20 s als Ereignis an HA (seit 2026-12-26): damit kann eine Automation z. B.
+    // den Bildschirmschoner eines Wand-Tablets abschwächen, solange Rezepte offen sind. Nur Admins dürfen
+    // Ereignisse auslösen; für alle anderen passiert nichts.
+    clearInterval(this._sichtTakt);
+    this._sichtTakt = setInterval(() => this._sichtMelden(), 20000);
+    setTimeout(() => this._sichtMelden(), 1000);
+  }
+
+  _sichtMelden(weg = false) {
+    const h = this._hass;
+    if (!h || !h.user || !h.user.is_admin || !h.connection) return;
+    if (!weg && (document.visibilityState !== "visible" || !this.offsetParent)) return;
+    h.callWS({ type: "fire_event", event_type: weg ? "rezepte_karte_verlassen" : "rezepte_karte_sichtbar" }).catch(() => {});
   }
 
   disconnectedCallback() {
+    clearInterval(this._sichtTakt);
+    this._sichtMelden(true);
+    window.removeEventListener("click", this._haZurueck, true);
     document.removeEventListener("visibilitychange", this._sichtbar);
     clearInterval(this._wachTakt);
     clearTimeout(this._preisTakt);
@@ -774,6 +802,26 @@ class RezepteCard extends HTMLElement {
     if (name === "plaene" && !a.plaene) this._plaeneLaden();
   }
 
+  // Genau einen Schritt zurück. false = schon auf der Startseite der Karte (dann darf HA nach Hause).
+  _zurueck() {
+    const $ = (id) => this.shadowRoot && this.shadowRoot.getElementById(id);
+    // Offene Dialoge, Bearbeiten und ein geöffnetes Rezept über ihre eigenen Knöpfe schließen
+    for (const id of ["bw-zu", "k-nein", "abbrechen", "zurueck"]) {
+      const b = $(id);
+      if (b) { b.click(); this._nachOben(); return true; }
+    }
+    const a = this._ang;
+    if (a) {
+      if (a.ansicht === "kochen") this._ansicht("gericht");
+      else if (a.ansicht === "assistent" && $("a-zurueck")) $("a-zurueck").click();
+      else if (a.ansicht !== "woche") this._ansicht("woche");
+      else { this._ang = null; this._status = ""; clearTimeout(this._preisTakt); this._render(); this._nachOben(); }
+      return true;
+    }
+    if (!this._start && this._alleMaerkte.length) { this._start = true; this._status = ""; this._render(); this._nachOben(); return true; }
+    return false;
+  }
+
   async _planLaden(woche) {
     const a = this._ang;
     if (!a) return;
@@ -913,7 +961,7 @@ class RezepteCard extends HTMLElement {
   // Ein Gericht dazu (i < 0) oder Gericht i tauschen – passend zum Budget, das noch frei ist
   async _einGericht(i) {
     const a = this._ang, p = a && a.plan;
-    if (!p || this._busy || this._marktFehlt()) return;
+    if (!p || this._busy) return;
     const vs = p.vorschlaege, alt = i >= 0 ? vs[i] : null;
     const budget = p.budget || 0;
     const frei = budget ? budget - this._summe() + (alt ? this._kosten(alt) : 0) : 0;
@@ -1714,7 +1762,6 @@ class RezepteCard extends HTMLElement {
       else { this._ang = null; this._render(); }
     });
     $("a-weiter")?.addEventListener("click", () => {
-      if (a.schritt === 0 && this._marktFehlt()) return;
       a.schritt++; this._status = ""; neu(); this._nachOben();
     });
     $("a-fertig")?.addEventListener("click", () => this._assistentFertig(true));
