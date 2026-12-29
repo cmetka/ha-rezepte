@@ -17,11 +17,9 @@ from datetime import date
 from pathlib import Path
 
 SYNC_CSV = Path("/opt/data/Apps/RezepteApp-Sync/marktpreise.csv")
-import os
-SSH = ["ssh", "-p", os.environ.get("HA_SSH_PORT", "22222"),
-       "-i", os.path.expanduser(os.environ.get("HA_SSH_KEY", "~/.ssh/id_ed25519")),
+SSH = ["ssh", "-p", "22222", "-i", "/opt/data/.ssh/id_ed25519",
        "-o", "StrictHostKeyChecking=accept-new",
-       f'{os.environ.get("HA_SSH_USER", "hassio")}@{os.environ.get("HA_HOST", "homeassistant.local")}']
+       "hassio@192.168.178.43"]
 ZIEL_REMOTE = "/config/rezepte/preise/marktpreise.csv"
 
 MARKT_NAMEN = {
@@ -68,11 +66,24 @@ def baue_ha_csv(zeilen: list[dict], bis_map: dict[str, str]) -> bytes:
     buf = io.StringIO()
     w = csv.DictWriter(buf, fieldnames=SPALTEN, delimiter=";", lineterminator="\r\n")
     w.writeheader()
+    # Basis: statische Regalpreise je (Zutat, Markt, Einheit) — dient als
+    # Normalpreis, sobald ein Angebot abgelaufen ist.
+    basis: dict[tuple[str, str, str], tuple[float, float]] = {}
+    for z in zeilen:
+        if z["section"] != "statisch":
+            continue
+        try:
+            bp, bm = float(z["preis"].replace(",", ".")), float(z["menge"].replace(",", "."))
+        except ValueError:
+            continue
+        if bp > 0 and bm > 0:
+            basis[(z["zutat"].casefold(), z["markt"], z["einheit"])] = (bp, bm)
     gueltig = {m: (
         f"{d[8:10]}.{d[5:7]}.{d[0:4]}"  # YYYY-MM-DD -> DD.MM.YYYY
         if (d := bis_map.get(m)) else "")
         for m in MARKT_NAMEN}
     n = 0
+    n_np = 0
     for z in zeilen:
         markt_name = MARKT_NAMEN.get(z["markt"], z["markt"].capitalize() or "")
         try:
@@ -82,6 +93,13 @@ def baue_ha_csv(zeilen: list[dict], bis_map: dict[str, str]) -> bytes:
             continue
         if preis <= 0 or menge <= 0:
             continue
+        normalpreis = ""
+        if z["section"] == "offerte":
+            b = basis.get((z["zutat"].casefold(), z["markt"], z["einheit"]))
+            if b:
+                # Regalpreis auf die Angebotspackung hochgerechnet,
+                # damit der Rueckfallpreis je Mengeneinheit stimmt.
+                normalpreis = f"{b[0] * menge / b[1]:.2f}".replace(".", ",")
         angebot_bis = gueltig.get(z["markt"], "") if z["section"] == "offerte" else ""
         w.writerow({
             "zutat": z["zutat"],
@@ -92,16 +110,18 @@ def baue_ha_csv(zeilen: list[dict], bis_map: dict[str, str]) -> bytes:
             "menge": f"{menge:g}",
             "einheit": z["einheit"],
             "packung": f"{menge:g} {z['einheit']}",
-            "normalpreis": "",
+            "normalpreis": normalpreis,
             "angebot_bis": angebot_bis,
             "hinweis": "Angebot" if angebot_bis else "",
             "kategorie": "",
             "quelle": "",
         })
         n += 1
+        if normalpreis:
+            n_np += 1
     out = buf.getvalue()
     print(f"HA-CSV gebaut: {n} Zeilen aus {len(zeilen)} Sync-Zeilen "
-          f"(Angebote bis: {', '.join(f'{m} {d or '?'}' for m, d in gueltig.items())})")
+          f"(Normalpreis gefuellt: {n_np} Angebotszeilen)")
     return out.encode("utf-8-sig")
 
 
