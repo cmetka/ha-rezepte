@@ -222,7 +222,7 @@
       "fields": {
         "maerkte": {
           "name": "Supermärkte",
-          "description": "Ketten: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland. Ohne Angabe: aus „Haushalt & Angebote“."
+          "description": "Ketten: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland, netto. Ohne Angabe: aus „Haushalt & Angebote“."
         },
         "plz": {
           "name": "Postleitzahl",
@@ -236,7 +236,7 @@
       "fields": {
         "maerkte": {
           "name": "Supermärkte",
-          "description": "Ketten: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland."
+          "description": "Ketten: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland, netto."
         },
         "plz": {
           "name": "Postleitzahl",
@@ -336,7 +336,7 @@
         },
         "maerkte": {
           "name": "Supermärkte",
-          "description": "Ketten: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland. Ohne Angabe: aus „Haushalt & Angebote“."
+          "description": "Ketten: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland, netto. Ohne Angabe: aus „Haushalt & Angebote“."
         },
         "plz": {
           "name": "Postleitzahl",

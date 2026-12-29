@@ -84,7 +84,7 @@ KI_VORSCHLAEGE = {
 
 
 def test_ketten() -> None:
-    assert list(MAERKTE) == ["penny", "lidl", "aldi_nord", "aldi_sued", "rewe", "kaufland"]
+    assert list(MAERKTE) == ["penny", "lidl", "aldi_nord", "aldi_sued", "rewe", "kaufland", "netto"]
     assert MAERKTE["aldi_sued"] == "Aldi Süd"
 
 

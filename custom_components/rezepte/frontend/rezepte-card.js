@@ -387,7 +387,7 @@ const kuerzel = (name) => {
   return w.length > 1 ? (w[0][0] + w[1][0]).toUpperCase() : String(name).slice(0, 2);
 };
 // Echte Marktlogos: liegen optional unter /local/rezepte/logos/<id>.svg (vom Nutzer selbst abgelegt, keine Markenzeichen im Repo)
-const MARKT_LOGOS = ["penny", "lidl", "aldi_nord", "aldi_sued", "rewe", "kaufland"];
+const MARKT_LOGOS = ["penny", "lidl", "aldi_nord", "aldi_sued", "rewe", "kaufland", "netto"];
 const logoMarkt = (id) => MARKT_LOGOS.includes(String(id)) ? `/local/rezepte/logos/${id}.svg` : "";
 
 class RezepteCard extends HTMLElement {

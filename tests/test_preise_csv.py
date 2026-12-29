@@ -88,7 +88,7 @@ async def test_websocket_reihenfolge(hass: HomeAssistant, eingerichtet, hass_ws_
     rang = ["lidl", "netto", "rewe", "edeka", "aldi_nord"]
     await c.send_json_auto_id({"type": "rezepte/haushalt_speichern", "markt_reihenfolge": rang})
     assert (await c.receive_json())["result"]["reihenfolge"] == rang
-    assert preise.prospekt_rang(hass) == "Lidl, dann Rewe, dann Aldi Nord"
+    assert preise.prospekt_rang(hass) == "Lidl, dann Netto, dann Rewe, dann Aldi Nord"
     await c.send_json_auto_id({"type": "rezepte/haushalt_speichern", "markt_reihenfolge": ["quatsch"]})
     assert not (await c.receive_json())["success"]
 

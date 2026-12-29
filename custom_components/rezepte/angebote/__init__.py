@@ -38,6 +38,7 @@ MAERKTE: dict[str, str] = {
     "aldi_sued": "Aldi Süd",
     "rewe": "Rewe",
     "kaufland": "Kaufland",
+    "netto": "Netto",
 }
 QUELLEN: dict[str, AngebotsQuelle] = {k: KiQuelle(k, n) for k, n in MAERKTE.items()}
 

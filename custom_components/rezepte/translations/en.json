@@ -222,7 +222,7 @@
       "fields": {
         "maerkte": {
           "name": "Supermarkets",
-          "description": "Chains: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland. Default: from the household settings."
+          "description": "Chains: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland, netto. Default: from the household settings."
         },
         "plz": {
           "name": "Postcode",
@@ -236,7 +236,7 @@
       "fields": {
         "maerkte": {
           "name": "Supermarkets",
-          "description": "Chains: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland."
+          "description": "Chains: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland, netto."
         },
         "plz": {
           "name": "Postcode",
@@ -336,7 +336,7 @@
         },
         "maerkte": {
           "name": "Supermarkets",
-          "description": "Chains: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland. Default: from the household settings."
+          "description": "Chains: penny, lidl, aldi_nord, aldi_sued, rewe, kaufland, netto. Default: from the household settings."
         },
         "plz": {
           "name": "Postcode",

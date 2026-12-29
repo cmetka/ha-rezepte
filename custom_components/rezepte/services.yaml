@@ -39,6 +39,8 @@ angebote_holen:
               value: rewe
             - label: Kaufland
               value: kaufland
+            - label: Netto
+              value: netto
     plz:
       required: false
       example: "30159"
@@ -65,6 +67,8 @@ aus_angeboten:
               value: rewe
             - label: Kaufland
               value: kaufland
+            - label: Netto
+              value: netto
     plz:
       required: false
       example: "30159"
@@ -256,6 +260,8 @@ was_kostet:
               value: rewe
             - label: Kaufland
               value: kaufland
+            - label: Netto
+              value: netto
     plz:
       required: false
       example: "30159"
