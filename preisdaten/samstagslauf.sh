@@ -24,6 +24,11 @@ python3 prospekte_export.py >> "$LOG" 2>&1
 RC=$?
 if [ $RC -ne 0 ]; then log "FEHLER: prospekte_export.py exit=$RC"; exit $RC; fi
 
+# 1b) Netto-Wochenprospekt via KaufDa ergaenzen (nicht fatal bei Fehler)
+python3 kaufda_netto.py >> "$LOG" 2>&1 \
+  && log "OK: KaufDa-Netto importiert" \
+  || log "WARNUNG: KaufDa-Netto fehlgeschlagen (siehe kaufda_bericht.json)"
+
 # 2) Sanity-Check: Angebotssektion vorhanden + Gueltigkeit im Zukunftsfenster
 if ! grep -q '# SECTION offerte' "$SYNC/marktpreise.csv"; then
   log "FEHLER: CSV enthaelt keine Angebotssektion"; exit 2
